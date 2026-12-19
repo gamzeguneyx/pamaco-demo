@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "url": "assets/AssetManifest.b951ddd3.bin",
+      "hash": "b951ddd3",
+      "size": 484,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/AssetManifest.bin.94ec3a82.json",
+      "hash": "94ec3a82",
+      "size": 650,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/FontManifest.ce862f97.json",
+      "hash": "ce862f97",
+      "size": 411,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/NOTICES.61bd6b63",
+      "hash": "61bd6b63",
+      "size": 1378563,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/roboto-bold.7d0b991e.ttf",
+      "hash": "7d0b991e",
+      "size": 170760,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/roboto-regular.79e85140.ttf",
+      "hash": "79e85140",
+      "size": 171676,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/robotocondensed-bold.03b4e804.ttf",
+      "hash": "03b4e804",
+      "size": 169800,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/assets/fonts/robotocondensed-regular.6a2cfb7e.ttf",
+      "hash": "6a2cfb7e",
+      "size": 170284,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/fonts/MaterialIcons-Regular.d9865b67.otf",
+      "hash": "d9865b67",
+      "size": 1645184,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/packages/material_ui/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/ink_sparkle.2dca5ab9.frag",
+      "hash": "2dca5ab9",
+      "size": 8890,
+      "urlHashed": true
+    },
+    {
+      "url": "assets/shaders/stretch_effect.ab412f07.frag",
+      "hash": "ab412f07",
+      "size": 6737,
+      "urlHashed": true
+    },
+    {
+      "url": "canvaskit/canvaskit.js",
+      "hash": "4719b51c",
+      "size": 87031,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/canvaskit.wasm",
+      "hash": "f3c2ff16",
+      "size": 7315452,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.js",
+      "hash": "b836e30a",
+      "size": 86270,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/chromium/canvaskit.wasm",
+      "hash": "e269e717",
+      "size": 5463539,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.js",
+      "hash": "02e82120",
+      "size": 63987,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm.wasm",
+      "hash": "eee8d996",
+      "size": 3612593,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.js",
+      "hash": "545e678b",
+      "size": 64100,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/skwasm_heavy.wasm",
+      "hash": "7f038b46",
+      "size": 5232730,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.js",
+      "hash": "6a95972e",
+      "size": 76114,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/webparagraph/canvaskit.wasm",
+      "hash": "01f0337c",
+      "size": 3753480,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.js",
+      "hash": "7a8fd95f",
+      "size": 59634,
+      "urlHashed": false
+    },
+    {
+      "url": "canvaskit/wimp.wasm",
+      "hash": "ff8c68c4",
+      "size": 3605233,
+      "urlHashed": false
+    },
+    {
+      "url": "favicon.png",
+      "hash": "cd06be0b",
+      "size": 551,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter.js",
+      "hash": "d2e7708f",
+      "size": 13169,
+      "urlHashed": false
+    },
+    {
+      "url": "flutter_bootstrap.js",
+      "hash": "cc5b2b84",
+      "size": 14607,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-192.png",
+      "hash": "3cc1badb",
+      "size": 2780,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-512.png",
+      "hash": "0d7a72ba",
+      "size": 8181,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-192.png",
+      "hash": "4d1e2ad9",
+      "size": 1383,
+      "urlHashed": false
+    },
+    {
+      "url": "icons/Icon-maskable-512.png",
+      "hash": "385a08ef",
+      "size": 3633,
+      "urlHashed": false
+    },
+    {
+      "url": "index.html",
+      "hash": "78d76dec",
+      "size": 2200,
+      "urlHashed": false
+    },
+    {
+      "url": "main.dart.6b750412.js",
+      "hash": "6b750412",
+      "size": 2745263,
+      "urlHashed": true
+    },
+    {
+      "url": "manifest.json",
+      "hash": "20ec44ed",
+      "size": 968,
+      "urlHashed": false
+    },
+    {
+      "url": "version.json",
+      "hash": "baac3512",
+      "size": 82,
+      "urlHashed": false
+    }
+  ]
+}
